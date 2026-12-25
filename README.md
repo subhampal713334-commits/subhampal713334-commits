@@ -6,7 +6,7 @@
 
 B.Tech Information Technology student at **Asansol Engineering College, West Bengal, India**
 
-[GitHub](https://github.com/subhampal713334-commits) · [LinkedIn](Add your LinkedIn URL) · [Email](Add your preferred email) · [Portfolio](Add your portfolio URL)
+[GitHub](https://github.com/subhampal713334-commits) · LinkedIn: **URL to add** · Email: **address to add** · Portfolio: **URL to add**
 
 </div>
 
