@@ -87,20 +87,7 @@ Asansol Engineering College
 
 I contribute to student technical engagement, technical activities and quizzes, conference coordination, and student innovation events, working with peers, mentors, and professionals. I have been involved in organizing an international technical conference and a student innovation event.
 
-## Achievements
 
-- **NPTEL Java Programming:** 97%
-- **IEEE conference-selected research paper:** Paper ID 292
-- Shortlisted for the **VOIS and Vodafone Idea Foundation Data Analytics Internship Program**
-- IEEE TEMS Student Branch Chapter Vice Chair, Asansol Engineering College
-
-## Currently Learning
-
-- Deep-learning foundations: perceptrons, activation functions, forward propagation, backpropagation, and gradient descent
-- CNNs and other advanced architectures
-- Data Structures and Algorithms, problem solving, and placement preparation
-
-I publish learning logs and Kaggle notebook implementations in my [deep-learning repository](https://github.com/subhampal713334-commits/deep-learning). It is an early-stage learning repo; organizing its notebooks and progress notes is part of my current portfolio work.
 
 ## GitHub Activity
 
