@@ -13,7 +13,7 @@ Building practical software, exploring applied ML research, and contributing to 
 
 ---
 
-## Profile
+## About Me
 
 I am an undergraduate Information Technology student developing experience across software engineering, machine learning, and applied research. My work includes full-stack applications, data-driven projects, and medical-image research. I am also a core member of a five-person Central Government-funded R&D team, contributing to software and ML development, prototyping, technical planning, and research documentation.
 
